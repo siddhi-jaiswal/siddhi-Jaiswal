@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Siddhi Jaiswal 👋
 
-<!--
-**siddhi-jaiswal/siddhi-Jaiswal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Business Analyst | Data Analytics | Smart Data Management
 
-Here are some ideas to get you started:
+I'm interested in transforming raw data into meaningful insights and solving business problems through data-driven approaches.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills & Tools
+- Python
+- Pandas
+- Microsoft Excel
+- Data Analysis
+- Data Visualization
+- Business Analysis
+- Smart Data Management
+
+### 📊 Featured Projects
+- **AI-Assisted Python Analysis** – Data cleaning, analysis and visualization using Python.
+- **Excel Superstore Dashboard** – Sales, profit and business performance analysis.
+- **Business Analyst Assignments** – Business problem-solving and digital process improvement.
+
+### 🎯 Currently Learning
+- Advanced Excel
+- Python for Data Analytics
+- Business Intelligence
+- Dashboard Development
+
+### 🤝 Connect With Me
+- LinkedIn: [Add your LinkedIn profile link]
+- GitHub: https://github.com/siddhi-jaiswal
+
